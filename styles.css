@@ -1,0 +1,67 @@
+.navbar {
+    background-color: #1a237e !important;
+
+}
+
+.navbar-brand span {
+    font-size: 14px;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffeb3b !important;
+
+}
+
+
+.btn-outline-light {
+    border-color: #ffffff;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background-color: #ffffff;
+    color: #1a237e;
+}
+
+.btn-light {
+    background-color: #3bdeff;
+    color: #1a237e;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-light:hover {
+    background-color: #fdd835;
+    color: #1a237e;
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.footer {
+    background-color: #1a237e !important;
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    border-top: 2px solid #3949ab !important;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.15);
+}
